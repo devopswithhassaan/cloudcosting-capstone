@@ -70,7 +70,10 @@ services:
       start_period: 10s
     restart: unless-stopped
     networks:
-      - app-network
+      app-network:
+        # nginx proxies to http://api-svc:8000, the same name as the Kubernetes Service.
+        aliases:
+          - api-svc
 
   frontend:
     build:
