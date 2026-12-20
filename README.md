@@ -7,10 +7,15 @@ user-specific External ID, inventories resources and 30-day spend, runs
 deterministic FinOps rules, and (optionally) asks an LLM via OpenRouter to
 write an executive report.
 
+
+<img src="docs/images/architecture.png" alt="Architecture diagram" width="800">
+
+
 > **Educational use only.** This repository contains no production
 > credentials, domains, or billing integration. You deploy and pay for your own
 > AWS resources. Never commit `.env`, AWS keys, database passwords, JWT
 > secrets, or OpenRouter keys — if one leaks, rotate it immediately.
+
 
 ## Contents
 
@@ -28,6 +33,8 @@ write an executive report.
 12. [Security checklist](#security-checklist)
 13. [Known limitations](#known-limitations)
 14. [Capstone tasks](#capstone-tasks)
+
+
 
 ## Tech stack
 
